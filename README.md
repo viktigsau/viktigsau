@@ -24,7 +24,7 @@ A FOSS android automation app.
 
 A place for redstoners to share their creations.
 
-### [Elemental 33](https://elem33.viktigsau.net)
+### [Elemental 33](https://viktigsau.net/elem33)
 
 A private lobby competitive addaptation of the elemental series.
 
