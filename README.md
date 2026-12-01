@@ -28,6 +28,10 @@ A place for redstoners to share their creations.
 
 A private lobby competitive addaptation of the elemental series.
 
+### [Meme 3](https://meme3.viktigsau.net)
+
+a web3 inspired meme sharing platform.
+
 ### [Redy? Set, Draw!](https://draw.viktigsau.net)
 
 A website where you draw on a shared canvas!
