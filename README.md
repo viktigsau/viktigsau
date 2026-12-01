@@ -8,7 +8,9 @@
 * [viktigsau @ github.com](https://github.com/viktigsau)
 * [viktig_sau @ x.com](https://x.com/viktig_sau)
 
-## Team Human
+## Activism
+
+### Team Human
 
 [https://teamhuman.org/](https://teamhuman.org/)
 
