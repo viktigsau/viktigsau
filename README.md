@@ -1,4 +1,4 @@
-# viktigsau.net
+# viktig_sau
 
 ## Socials
 
