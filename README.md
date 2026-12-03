@@ -1,6 +1,6 @@
 # viktigsau.net
 
-## Socials:
+## Socials
 
 * [Feedback Form](https://form.viktigsau.net/p/feedback)
 * [viktigsau.net](https://viktigsau.net)
