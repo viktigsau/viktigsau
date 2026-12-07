@@ -1,6 +1,6 @@
 # Elemental 33 (Beta)
 
-A private lobby competitive addaptation of the elemental series.
+A private lobby competitive adaptation of the elemental series.
 
 ## [Open The Game](https://elem33.viktigsau.net/app)
 
